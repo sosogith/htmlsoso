@@ -1,0 +1,88 @@
+@charset "UTF-8";
+
+body {
+    /* background-color: rgb(246, 240, 255); */
+    background-image: linear-gradient(#FFFFFF, #f3e7ff, #fce9ff, #ffe1f0, #ffdbea, #d8ecff, #c5e3ff, #b3daff);
+}
+
+h1 {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: lighter;
+    color: aliceblue;
+    background-color: rgb(210, 183, 255);
+}
+
+.basico {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: lighter;
+    color: rgb(177, 142, 243);
+}
+
+.intermediario {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: lighter;
+        color: rgb(177, 142, 243);
+}
+
+.avançado {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: lighter;
+        color: rgb(177, 142, 243);
+}
+
+.p1 {
+    text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+color: rgb(200, 170, 255);
+/* font-weight: lighter; */
+}
+
+.p2 {
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+color: rgb(200, 170, 255);
+/* font-weight: lighter; */
+}
+
+.p3 {
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+color: rgb(200, 170, 255);
+/* font-weight: lighter; */
+}
+
+.video-container {
+    text-align: center;
+}
+
+.divum {
+    text-align: center;
+    margin: auto;
+}
+
+.divdois {
+    text-align: center;
+    margin: auto;
+}
+
+@font-face {
+  font-family: fox;
+  src: url('fox\ in\ the\ snow.ttf')
+}
+
+.rosinhapart {
+text-align: center;
+font-family: fox;
+color: #ffa1c8;
+}
+
+.rosinhapartdois {
+    text-align: center;
+font-family: fox;
+    color: #ff76af;
+
+}

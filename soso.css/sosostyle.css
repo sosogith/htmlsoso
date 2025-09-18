@@ -1,0 +1,206 @@
+@charset "UTF-8";
+
+@font-face {
+  font-family: Barrio;
+  src: url('Barrio-Regular.otf')
+}
+
+h1 {
+    text-align: center;
+  font-family: Barrio;
+  opacity: 0;                   
+  animation: chessur 3s forwards; 
+}
+
+h2 {
+    text-align: center;
+  font-family: Barrio;
+  opacity: 0;                   
+  animation: chessur 15s forwards; 
+}
+
+.aliceechessur{
+    width: 30%;
+    display: block;
+    margin: auto;
+     opacity: 0;                   
+  animation: chessur 7s forwards; 
+}
+
+.fala-de-Chesire {
+        width: 25%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin: auto;
+  opacity: 0;                   
+  animation: chessur 14s forwards; 
+}
+
+@keyframes chessur {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes chessur {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.alicheshire {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     text-shadow: 2px 2px 5px rgb(187, 187, 187);
+}
+
+
+        img {
+            width: 20%;
+            margin-right: 10px;
+            display: inline-block;
+        }
+        .alicegalery {
+
+            display: flex;
+            justify-content: space-around;
+            gap: 10px;
+        }
+        .alicegalery img {
+
+            width: 20%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+    .alicegalery img {
+    opacity: 0;                     /* Começam invisíveis */
+    transform: translateY(50px);    /* Começam “abaixo” */
+    animation: lift 8s forwards;    /* Animação de levantar */
+    }
+
+.cheshireappear{
+    width: 25%;
+    display: block;
+    margin: auto;
+    opacity: 0;                   
+    animation: chessur 15s forwards; 
+}
+
+.alicegalery img:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.alicegalery img:nth-child(3) {
+  animation-delay: 4s;
+}
+
+    @keyframes lift {
+  to {
+    opacity: 1;
+    transform: translateY(0);    /* Sobe para a posição normal */
+  }
+}
+/* Container geral */
+.cheshirepart, .whiterabbitpart {
+    width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espaço entre imagem e texto */
+  margin: 40px 0;
+}
+
+/* Alternando a ordem para o segundo bloco (opcional) */
+.whiterabbitpart {
+  flex-direction: row-reverse; /* Imagem à direita, texto à esquerda */
+}
+
+/* Imagens: aparecem da esquerda (ou direita no bloco invertido) */
+.cheshirepart img {
+  opacity: 0;
+  transform: translateX(-200px); /* Vem da esquerda */
+  animation: slideRight 1s forwards;
+  animation-delay: 10s;
+}
+
+.whiterabbitpart img {
+  opacity: 0;
+  transform: translateX(200px); /* Vem da direita */
+  animation: slideRight 1s forwards;
+  animation-delay: 12s;
+}
+
+/* Texto: aparece de baixo para cima */
+.cheshirepart .text,
+.whiterabbitpart .text {
+  opacity: 0;
+  transform: translateY(50px); /* Começa abaixo */
+  animation: lift 1s forwards;
+}
+
+.cheshirepart .text {
+  animation-delay: 9s;
+}
+
+.whiterabbitpart .text {
+  animation-delay: 11s;
+}
+
+/* Animações */
+@keyframes slideRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes lift {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Estilo opcional para o texto */
+.text h3 {
+    font-family: Barrio;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.text p {
+  line-height: 1.5;
+    font-size: 24px;
+}
+
+.sosocontact{
+    width: 40%;
+    display: block;
+    margin: auto;
+        opacity: 0;                   
+    animation: chessur 25s forwards; 
+}
+
+.socialmidia {
+    width: 190px;
+    display: flex; /* flex para alinhar horizontalmente */
+    align-items: center; /* centraliza verticalmente */
+    gap: 10px; /* espaço entre o ícone e o texto */
+    margin: auto;
+    opacity: 0;                   
+    animation: chessur 25s forwards; 
+}
+
+.socialmidia img {
+    width: 40px; /* tamanho do ícone */
+    height: 40px;
+}
+
+.social-text {
+    font-family: Barrio, sans-serif; 
+    font-size: 18px;
+}
+
+h2{
+    font-family: Barrio;
+}
+ /* text-shadow: 2px 2px 5px black, -1px -1px 2px red */
